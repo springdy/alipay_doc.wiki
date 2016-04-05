@@ -12,7 +12,7 @@
 | 参数 | 说明
 | ---- |---- |
 | username | 登录用户名
-| from | 默认从alipay登录，taobao从淘宝登录
+| from | 默认从alipay登录(空串或不传)，`taobao` 从淘宝登录
 | cookies | 授信的cookie值，[ { "domain":".alipay.com", "value":"cookie value" } ]
 
 
